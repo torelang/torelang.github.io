@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>töre — Düşüncelerin seninle kalsın.</title>
+  <meta name="description" content="töre ile düşüncelerin seninle kalsın. Yapay zekâ çağında makinenin sınırını çizen açık Türkçe güvenlik dili. Çerezsiz ve izleyicisiz.">
+  <meta name="theme-color" content="#0E1D38">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none';">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=20270101">
+  <script src="site.js?v=20270101" defer></script>
+</head>
+<body data-scene="cover" data-phase="idle" data-side="none" data-level="merak" data-step="1" data-run="ready" data-slide="0" data-motion="on">
+
+  <!-- Bengü Kültür Kütüphanesi sembol deposu (48x48, 2.6 keskin çizgi, sıfır yıldız) -->
+  <svg class="sembol-deposu" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="oz-harf" viewBox="0 0 120 120">
+      <path fill="currentColor" transform="translate(26.28 100.49) scale(0.10783 -0.10783)" d="M306.5 -14Q225.5 -14 165 16.75Q104.5 47.5 71 106Q37.5 164.5 37.5 247Q37.5 338.5 72.75 402Q108 465.5 172.25 498.75Q236.5 532 323.5 532Q403 532 462.5 502.25Q522 472.5 555 414.5Q588 356.5 588 271.5Q588 183.5 553.5 119.5Q519 55.5 455.75 20.75Q392.5 -14 306.5 -14ZM322.5 3.5Q356.5 3.5 377.5 26Q399 48.5 409.25 102.5Q419.5 156.5 419.5 250.5Q419.5 327 412 378Q404.5 429 389.75 459Q375 489 354.5 501.75Q334 514.5 308 514.5Q274 514.5 251 492.75Q228 471 216.75 419.25Q205.5 367.5 205.5 277Q205.5 173.5 220.25 113.5Q235 53.5 261.25 28.5Q287.5 3.5 322.5 3.5ZM428.18 614.5Q390.5 614.5 368.25 634.87Q346 655.24 346 690Q346 724 367.88 744.5Q389.76 765 428.13 765Q467 765 488.5 745Q510 725 510 690.5Q510 656 487.43 635.25Q464.85 614.5 428.18 614.5ZM197.95 614.5Q161 614.5 138.5 634.87Q116 655.24 116 690Q116 724 137.82 744.5Q159.65 765 197.89 765Q237.5 765 258.75 745Q280 725 280 690.5Q280 656 257.37 635.25Q234.74 614.5 197.95 614.5Z"/>
+    </symbol>
+
+    <symbol id="m-im" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M10 8V40"/><path d="M10 24H38"/><path d="M38 8V40"/>
+      <rect x="20" y="20" width="8" height="8" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="m-goz" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M24 4 44 24 24 44 4 24Z"/><path d="M24 13 35 24 24 35 13 24Z"/>
+      <path fill="currentColor" stroke="none" d="M24 20.5 27.5 24 24 27.5 20.5 24Z"/>
+    </symbol>
+    <symbol id="m-suyolu" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M2 18 10 10 18 18 26 10 34 18 42 10 46 14"/>
+      <path d="M2 30 10 22 18 30 26 22 34 30 42 22 46 26"/>
+      <path d="M2 42 10 34 18 42 26 34 34 42 42 34 46 38"/>
+    </symbol>
+    <symbol id="m-salur" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M10 36V8"/><path d="M10 36 26 8"/><path d="M26 6V42"/><path d="M26 8 38 36"/>
+    </symbol>
+    <symbol id="m-yuregir" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M6 30H18V20H26"/><path d="M26 24H42"/><path d="M26 27.5H42"/><path d="M26 31H42"/>
+    </symbol>
+    <symbol id="m-agac" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M24 44V4"/>
+      <path d="M24 12 17 6M24 12 31 6"/>
+      <path d="M24 21 14 13M24 21 34 13"/>
+      <path d="M24 30 11 20M24 30 37 20"/>
+      <path d="M15 44H33M19 40H29"/>
+    </symbol>
+    <symbol id="m-sandikli" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M6 16H42V38H6Z"/><path d="M6 24H42"/><path d="M24 16V38"/>
+      <path fill="currentColor" stroke="none" d="M20 30 24 26 28 30 24 34Z"/>
+    </symbol>
+    <symbol id="m-okyay" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M12 8 28 24 12 40"/><path d="M12 8V40"/><path d="M6 24H40"/><path d="M34 18 40 24 34 30"/>
+    </symbol>
+    <symbol id="m-okharfi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M24 44V6"/><path d="M14 16 24 6 34 16"/>
+    </symbol>
+    <symbol id="m-serge" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M24 42V14"/><path d="M14 42H34"/><path d="M14 24H34"/><path d="M17 14H31"/><path d="M19 8 24 4 29 8 24 14Z"/>
+    </symbol>
+    <symbol id="m-tunduk" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M12 6H36L42 12V36L36 42H12L6 36V12Z"/>
+      <path d="M14 14 34 34"/><path d="M34 14 14 34"/>
+      <path d="M24 6V42"/><path d="M6 24H42"/>
+    </symbol>
+    <symbol id="m-otag" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M6 40V22L16 12H32L42 22V40Z"/>
+      <path d="M6 22H42"/><path d="M18 12 24 6 30 12"/>
+      <path d="M20 40V28H28V40"/>
+    </symbol>
+    <symbol id="m-kayi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M10 40V12"/><path d="M38 40V12"/><path d="M10 18 24 8 38 18"/><path d="M24 40V14"/>
+    </symbol>
+    <symbol id="m-bayindir" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M8 10H40"/><path d="M24 10V40"/><path d="M12 26 24 16 36 26"/><path d="M16 40H32"/>
+    </symbol>
+    <symbol id="m-dodurga" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M10 8V40H38"/><path d="M10 24H30V40"/><path d="M18 14H38V30"/>
+    </symbol>
+    <symbol id="m-cavuldur" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M24 6V42"/><path d="M10 18 24 6 38 18"/><path d="M14 30H34"/><path d="M18 42H30"/>
+    </symbol>
+    <symbol id="m-bugduz" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M12 10H36"/><path d="M12 10 24 26 36 10"/><path d="M24 26V40"/><path d="M14 34H34"/>
+    </symbol>
+    <symbol id="m-yazir" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M8 24H40"/><path d="M24 8V40"/><path d="M8 12H18V24"/><path d="M40 36H30V24"/>
+    </symbol>
+    <symbol id="m-kinik" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M12 38V10H36V22H20"/><path d="M20 22 36 38"/>
+    </symbol>
+    <symbol id="m-elibelinde" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M20 6H28V14H20Z"/><path d="M14 14H34V24H14Z"/>
+      <path d="M14 19H6V29H14"/><path d="M34 19H42V29H34"/>
+      <path d="M24 24V34"/><path d="M14 42 24 34 34 42Z"/>
+    </symbol>
+    <symbol id="m-cengel" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M10 18V8H24V40H38V30"/><path d="M16 24H32"/>
+    </symbol>
+    <symbol id="m-kurtagzi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M6 12H42"/><path d="M6 36H42"/>
+      <path d="M6 12 15 24 24 12 33 24 42 12"/>
+      <path d="M6 36 15 24 24 36 33 24 42 36"/>
+    </symbol>
+    <symbol id="m-kurtizi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M8 24H40"/>
+      <path d="M12 14H20V20H12Z"/><path d="M28 14H36V20H28Z"/>
+      <path d="M20 28H28V34H20Z"/>
+    </symbol>
+    <symbol id="m-akrep" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M24 8V36"/><path d="M12 14H20V24H12"/><path d="M36 14H28V24H36"/>
+      <path d="M16 32H32"/><path d="M18 40 24 36 30 40"/>
+    </symbol>
+    <symbol id="m-birlesim" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M8 14 22 24 8 34Z"/><path d="M40 14 26 24 40 34Z"/>
+      <rect x="21" y="21" width="6" height="6" fill="currentColor" stroke="none"/>
+    </symbol>
+  </svg>
+
+  <!-- Üst şerit: sade, kutusuz, her sahnede tıklanabilir -->
+  <header id="ust-serit">
+    <button id="btn-marka" class="ust-marka" type="button" lang="tr" aria-label="töre ana sayfa veya kapak">
+      <svg class="marka-harf" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><use href="#oz-harf"/></svg>
+      <span class="marka-ad">töre</span>
+    </button>
+    <div class="ust-sag">
+      <button id="btn-hareket" class="ust-link" type="button" data-i18n="btn_hareket_durdur">Hareketi durdur</button>
+      <button id="btn-dil" class="ust-link" type="button" data-i18n="btn_dil">EN</button>
+      <button id="btn-ana-gec" class="ust-link ust-ana" type="button" data-i18n="btn_ana_gec">Doğrudan ana sayfaya geç</button>
+    </div>
+  </header>
+
+  <div id="stage">
+
+    <!-- Sahne 0: Diyagonal Kapak (sabit yüzdeli clip-path ile gerçek 1400ms / 2000ms akış!) -->
+    <section id="cover" class="scene" aria-label="Dil seçimi / Language">
+      <button id="cover-left" class="cover-half" type="button" lang="tr">
+        <span class="cover-inner">
+          <img class="gece-arka-img" src="otag_gece.jpg" alt="" aria-hidden="true">
+          <span class="gece-perde" aria-hidden="true"></span>
+          <canvas id="ocak-tuval" class="ocak-tuval" aria-hidden="true"></canvas>
+          <span class="cover-copy">
+            <span class="cover-rozet">
+              <svg class="rozet-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-tunduk"/></svg>
+              <span class="cover-kicker">töre · ocak</span>
+            </span>
+            <span class="cover-title">Türkçe <b>anlaşabiliriz</b></span>
+            <span class="cover-sub">töre ile düşüncelerin seninle kalsın.</span>
+            <span class="eylem-hat cover-eylem">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-serge"/></svg>
+              <span class="eylem-metin">Başla</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </span>
+          </span>
+        </span>
+      </button>
+
+      <button id="cover-right" class="cover-half" type="button" lang="en">
+        <span class="cover-inner">
+          <span class="cover-en-doku" aria-hidden="true"></span>
+          <svg class="cover-en-motif" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-agac"/></svg>
+          <svg class="cover-en-motif-ikincil" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-otag"/></svg>
+          <span class="cover-copy">
+            <span class="cover-rozet cover-rozet-en">
+              <svg class="rozet-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yuregir"/></svg>
+              <span class="cover-kicker" lang="tr">töre · ocak</span>
+            </span>
+            <span class="cover-title">We can understand each other in <b>English</b>.</span>
+            <span class="cover-sub">With töre, your thoughts stay yours.</span>
+            <span class="eylem-hat eylem-koyu cover-eylem-en">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-tunduk"/></svg>
+              <span class="eylem-metin">Enter</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </span>
+          </span>
+        </span>
+      </button>
+
+      <svg id="seam" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <line id="seam-line" x1="70" y1="0" x2="53.6" y2="100"/>
+      </svg>
+    </section>
+
+    <!-- Sahne 1: Üç Sütun (her sütunda eylem hattı milimetrik olarak AYNI yatay hizada!) -->
+    <section id="levels" class="scene" aria-label="Anlatım düzeyi">
+      <img class="gece-arka-img levels-arka-img" src="otag_gece.jpg" alt="" aria-hidden="true">
+      <span class="levels-perde" aria-hidden="true"></span>
+      <div class="levels-grid" data-hover-level="none">
+
+        <button id="level-merak" class="level-col" type="button" data-level-pick="merak">
+          <span class="level-bg" aria-hidden="true"></span>
+          <span class="level-doku" aria-hidden="true"></span>
+          <svg class="level-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg>
+          <span class="level-content">
+            <span class="sutun-madalyon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg></span>
+            <span class="level-label" data-i18n="lvl_merak_label">Sadece merak ettiğim için geldim</span>
+            <span class="level-note" data-i18n="lvl_merak_note">Tek satır kod yok.</span>
+            <span class="eylem-hat level-cta">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg>
+              <span class="eylem-metin" data-i18n="lvl_merak_cta">Kapıyı gör</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </span>
+          </span>
+        </button>
+
+        <button id="level-gundelik" class="level-col" type="button" data-level-pick="gundelik">
+          <span class="level-bg" aria-hidden="true"></span>
+          <span class="level-doku" aria-hidden="true"></span>
+          <svg class="level-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-suyolu"/></svg>
+          <span class="level-content">
+            <span class="sutun-madalyon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-suyolu"/></svg></span>
+            <span class="level-label-blok">
+              <span class="level-dil-etiket">[veri] ≠ [emir] · sır → 0</span>
+              <span class="level-label" data-i18n="lvl_gundelik_label">Yapay zekâyı biraz biliyorum</span>
+            </span>
+            <span class="level-note" data-i18n="lvl_gundelik_note">Okunan söz, verilen emirden ayrılır.</span>
+            <span class="eylem-hat level-cta">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-suyolu"/></svg>
+              <span class="eylem-metin" data-i18n="lvl_gundelik_cta">Akışı gör</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </span>
+          </span>
+        </button>
+
+        <button id="level-teknik" class="level-col" type="button" data-level-pick="teknik">
+          <span class="level-bg" aria-hidden="true"></span>
+          <span class="level-doku" aria-hidden="true"></span>
+          <svg class="level-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-salur"/></svg>
+          <span class="level-content">
+            <span class="sutun-madalyon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-salur"/></svg></span>
+            <span class="level-label-blok">
+              <code class="level-kod-satir">// töre 2 · derleme zamanı</code>
+              <code class="level-label level-label-kod" data-i18n="lvl_teknik_label">girdi sır -&gt; engel</code>
+            </span>
+            <code class="level-note level-note-kod" data-i18n="lvl_teknik_note">maskele -&gt; 0 · onayla -&gt; emir</code>
+            <span class="eylem-hat level-cta">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-salur"/></svg>
+              <span class="eylem-metin" data-i18n="lvl_teknik_cta">Kodla gör</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </span>
+          </span>
+        </button>
+
+      </div>
+      <div id="level-expand" data-expand-from="merak" aria-hidden="true"></div>
+    </section>
+
+    <!-- Sahne 2: Optik Gözlemevi Kapı Sahnesi (kaba 2B kareler yerine ışık perdesi + Tündük halkaları!) -->
+    <section id="demo" class="scene" aria-labelledby="demo-baslik">
+      <img class="gece-arka-img demo-arka-img" src="otag_gece.jpg" alt="" aria-hidden="true">
+      <canvas id="kapi-tuval" aria-hidden="true"></canvas>
+
+      <div class="demo-overlay">
+        <div class="demo-ust">
+          <div id="demo-adimlar" role="group" aria-label="Gösteri adımları">
+            <button class="adim-sec" type="button" data-step-btn="1" aria-current="step">
+              <span class="adim-no">01</span>
+              <span class="adim-ad" data-i18n="demo_s1">Sır</span>
+            </button>
+            <button class="adim-sec" type="button" data-step-btn="2">
+              <span class="adim-no">02</span>
+              <span class="adim-ad" data-i18n="demo_s2">Maskele</span>
+            </button>
+            <button class="adim-sec" type="button" data-step-btn="3">
+              <span class="adim-no">03</span>
+              <span class="adim-ad" data-i18n="demo_s3">Onay</span>
+            </button>
+          </div>
+          <h2 id="demo-baslik">Maskesiz sır ışık perdesinden geçemez</h2>
+          <p id="demo-aciklama">Şifren dışarı çıkmak istiyor. Gözlemevi perdesi kapalı kalır; tek bir ışık bile karşıya sızmaz.</p>
+          <pre id="demo-kod">töre 2</pre>
+        </div>
+
+        <div class="demo-alt">
+          <span id="demo-sonuc" data-kind="wait">Hazır</span>
+          <p id="demo-iz"></p>
+          <button id="btn-demo-eylem" class="eylem-hat eylem-vurgu" type="button">
+            <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use id="demo-eylem-ikon" href="#m-salur"/></svg>
+            <span class="eylem-metin" id="demo-eylem-metin">Maskele ve geçir</span>
+            <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+            <span class="eylem-cizgi" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div id="live-status" class="sr-only" aria-live="polite"></div>
+    </section>
+
+  </div>
+
+  <!-- Sahne 3: 7 Tam Ekran Akış Slaytı (kaydırdıkça değişen Otağ gece atmosferi!) -->
+  <main id="hub" tabindex="-1">
+    <div class="hub-gece-arka" aria-hidden="true">
+      <img class="gece-arka-img" src="otag_gece.jpg" alt="" aria-hidden="true">
+      <span class="hub-gece-perde" aria-hidden="true"></span>
+    </div>
+    <canvas id="hub-ocak-tuval" class="hub-ocak-tuval" aria-hidden="true"></canvas>
+
+    <!-- 0 · töre projesi | Neden töre? (töre kutusuz, hover'da YEŞİL; ikili açılır düzen!) -->
+    <section id="slayt-0" class="slayt slayt-ikili is-active" data-hover-split="none" aria-labelledby="s0-baslik">
+      <div class="bolme" data-split-side="left">
+        <p class="slayt-kicker">
+          <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yuregir"/></svg>
+          <span data-i18n="s0_kicker">töre projesi</span>
+        </p>
+        <h1 id="s0-baslik" class="slayt-h1">
+          <button id="btn-s0-tore" class="tore-tetik" type="button" data-i18n="s0_tore_btn">töre</button> ile düşüncelerin <b>seninle</b> kalsın.
+        </h1>
+        <p class="slayt-giris" data-i18n="s0_giris">Yapay zekâ bir belgeyi okurken içine gizlenmiş bir sözü senin emrin sanabilir; bir sır da dışarı sızabilir. töre, kuralı iş başlamadan koyan açık bir Türkçe güvenlik dilidir.</p>
+        <div class="s0-eylem">
+          <button id="btn-s0-demo" class="eylem-hat eylem-vurgu" type="button">
+            <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-salur"/></svg>
+            <span class="eylem-metin" data-i18n="s0_demo_btn">Kapıyı canlı gör</span>
+            <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+            <span class="eylem-cizgi" aria-hidden="true"></span>
+          </button>
+        </div>
+        <figure class="yunus">
+          <blockquote><p lang="tr">Söz ola kese savaşı, söz ola bitire başı.</p></blockquote>
+          <figcaption><span class="yunus-ad">Yunus Emre</span> · <span data-i18n="s0_yunus_not">“baş” = eski dilde yara</span></figcaption>
+        </figure>
+      </div>
+      <div class="bolme bolme-ayrac" data-split-side="right">
+        <p class="kart-ust-etiket">
+          <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-elibelinde"/></svg>
+          <span data-i18n="s0_neden_etiket">Adın kökü</span>
+        </p>
+        <h2 class="slayt-h2" data-i18n="s0_neden_baslik">Neden töre?</h2>
+        <p class="slayt-metin" data-i18n="s0_neden_metin">Kadim Türk geleneğinde töre, güçlünün keyfi değil; hakanın bile üstünde duran, herkesin bildiği ortak adalet ölçüsüdür. Kural görünürdür, koyanı bellidir, itiraz edilip düzeltilebilir. Yapay zekâ çağında makinenin sınırını çizen bir dile bundan daha çok yakışan bir ad yok.</p>
+        <p class="slayt-not" data-i18n="s0_neden_not">Bu sözcük yakın tarihte baskının gerekçesi olarak da kullanıldı. töre onu tersi anlamda geri alır: yazılı, itiraz edilebilir ve herkesin görebildiği ortak sınır olarak.</p>
+      </div>
+    </section>
+
+    <!-- 1 · Okuma Sırası (Mavi · Sarı · Yeşil, soldaki çizgiler kalktı, 03=02 yapısı!) -->
+    <section id="slayt-1" class="slayt slayt-okuma" data-hover-focus="none" aria-labelledby="s1-baslik">
+      <div class="bolme okuma-sol">
+        <div class="okuma-vitrin okuma-mavi" data-focus-item="1">
+          <p class="durak-no">
+            <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-cavuldur"/></svg>
+            <span>01 · <span data-i18n="s1_makale_tur">ön baskı · amiral makale</span></span>
+          </p>
+          <h2 id="s1-baslik" class="slayt-h1-makale">Neden yapay zekâ <b>Türkçe</b> konuşmalı?</h2>
+          <p class="slayt-giris" data-i18n="s1_makale_ozet">Türkçede “onayladı” ile “onaylamış” aynı şey değildir: biri gördüğünü, öteki duyduğunu söyler. Bu çalışma o küçük ekin yapay zekâ güvenliğine ne öğretebileceğini anlatır.</p>
+          <p class="slayt-not" data-i18n="s1_yazar">Hüseyin Önder Samet · 2026</p>
+          <div class="makale-eylem">
+            <a class="eylem-hat" href="https://github.com/torelang/tore" target="_blank" rel="noopener noreferrer">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg>
+              <span class="eylem-metin" data-i18n="s1_oku_btn">Makaleyi oku</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="bolme bolme-ayrac okuma-sag">
+        <div class="okuma-kat okuma-sari" data-focus-item="2">
+          <p class="durak-no">
+            <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-dodurga"/></svg>
+            <span>02 · <span data-i18n="s1_gecmis_etiket">açık sicil</span></span>
+          </p>
+          <h3 class="slayt-alt" data-i18n="s1_gecmis_baslik">Daha fazla merak ediyorsan</h3>
+          <p class="slayt-not" data-i18n="s1_gecmis_not">35 günlük geçmiş: 27 Kas – 31 Ara 2026</p>
+          <ol class="gecmis-liste">
+            <li class="gecmis-satir">
+              <time class="gecmis-tarih" datetime="2026-12-06" data-i18n="s1_g1_tarih">6 Ara 2026</time>
+              <a class="bag" href="https://doi.org/10.5281/zenodo.24801140" target="_blank" rel="noopener noreferrer" lang="en">When Deliberation Becomes Habit</a>
+            </li>
+            <li class="gecmis-satir">
+              <time class="gecmis-tarih" datetime="2026-12-13" data-i18n="s1_g2_tarih">13 Ara 2026</time>
+              <a class="bag" href="https://doi.org/10.5281/zenodo.25159492" target="_blank" rel="noopener noreferrer" lang="en">Kurultay Decision Gate</a>
+            </li>
+          </ol>
+          <div class="kat-eylem">
+            <a class="eylem-hat" href="https://doi.org/10.5281/zenodo.24801140" target="_blank" rel="noopener noreferrer">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-agac"/></svg>
+              <span class="eylem-metin" data-i18n="s1_arsiv_btn">Zenodo kayıtlarına git</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="okuma-kat okuma-yesil" data-focus-item="3">
+          <p class="durak-no kanit-etiket">
+            <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-kayi"/></svg>
+            <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-im"/></svg>
+            <span>03 · <span data-i18n="s1_kanit_baslik">Açık dil ve kanıt paketi</span></span>
+          </p>
+          <h3 class="slayt-alt" data-i18n="s1_kanit_alt">Kendi bilgisayarında doğrula</h3>
+          <p class="slayt-not" data-i18n="s1_kanit_giris">İnsanlar “kanıtlamış” değil, kendi bilgisayarında görüp “kanıtladı” desin diye.</p>
+          <dl class="kanit-kompakt">
+            <div><dt>.töre v0.2</dt><dd data-i18n="s1_k1">64 komut · 48/48 test · gen2 == gen3</dd></div>
+            <div><dt>Lean 4.37.1</dt><dd data-i18n="s1_k2">14 teorem · 0 sorry</dd></div>
+            <div><dt>Mühür-240</dt><dd data-i18n="s1_k3">%96,7 EN kaçırma · 20/20 -ma/-me</dd></div>
+          </dl>
+          <div class="kat-eylem">
+            <a class="eylem-hat" href="https://github.com/torelang/tore" target="_blank" rel="noopener noreferrer">
+              <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-salur"/></svg>
+              <span class="eylem-metin" data-i18n="s1_kanit_btn">Kanıt paketini incele</span>
+              <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+              <span class="eylem-cizgi" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · Neyi Kanıtlamadık? (Sol 01..07 Liste | Sağ Saf Yazı Odak Alanı, Yuvarlak Çember YOK!) -->
+    <section id="slayt-2" class="slayt slayt-sinir" data-focus-idx="0" aria-labelledby="s2-baslik">
+      <div class="sinir-duzen">
+        <div class="sinir-liste-kol">
+          <h2 id="s2-baslik" class="slayt-h2">Neyi <b>kanıtlamadık?</b></h2>
+          <p class="slayt-giris" data-i18n="s2_giris">Bir sayı yalnız ölçtüğü şeyi söyler. Her sınırı tek tek incele.</p>
+          <ol class="cark-yay">
+            <li><button class="cark-oge" type="button" data-cark-idx="0" data-active="true">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-akrep"/></svg></span>
+              <span class="cark-oge-no">01</span>
+              <span class="cark-oge-ad" data-i18n="s2_1_ad">Örtük akış</span>
+            </button></li>
+            <li><button class="cark-oge" type="button" data-cark-idx="1">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-cengel"/></svg></span>
+              <span class="cark-oge-no">02</span>
+              <span class="cark-oge-ad" data-i18n="s2_2_ad">Dış C işlevleri</span>
+            </button></li>
+            <li><button class="cark-oge" type="button" data-cark-idx="2">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-kurtagzi"/></svg></span>
+              <span class="cark-oge-no">03</span>
+              <span class="cark-oge-ad" data-i18n="s2_3_ad">İşletim sistemi yalıtımı</span>
+            </button></li>
+            <li><button class="cark-oge" type="button" data-cark-idx="3">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-kurtizi"/></svg></span>
+              <span class="cark-oge-no">04</span>
+              <span class="cark-oge-ad" data-i18n="s2_4_ad">Yan kanallar</span>
+            </button></li>
+            <li><button class="cark-oge" type="button" data-cark-idx="4">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-birlesim"/></svg></span>
+              <span class="cark-oge-no">05</span>
+              <span class="cark-oge-ad" data-i18n="s2_5_ad">Onayın niteliği</span>
+            </button></li>
+            <li><button class="cark-oge" type="button" data-cark-idx="5">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-im"/></svg></span>
+              <span class="cark-oge-no">06</span>
+              <span class="cark-oge-ad" data-i18n="s2_6_ad">Derleyicinin kusursuzluğu</span>
+            </button></li>
+            <li><button class="cark-oge" type="button" data-cark-idx="6">
+              <span class="cark-oge-tamga"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg></span>
+              <span class="cark-oge-no">07</span>
+              <span class="cark-oge-ad" data-i18n="s2_7_ad">Dış denetim</span>
+            </button></li>
+          </ol>
+        </div>
+
+        <div class="sinir-yazi-kol" aria-live="polite">
+          <div class="sinir-odak">
+            <svg class="sinir-odak-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use id="sinir-odak-ikon" href="#m-akrep"/></svg>
+            <p id="sinir-odak-no" class="sinir-odak-no">01 / 07</p>
+            <h3 id="sinir-odak-ad" class="sinir-odak-ad">Örtük akış</h3>
+            <p id="sinir-odak-metin" class="sinir-odak-metin">Yalnız açık bilgi akışı denetlenir. Sır değerine bakıp dallanmak kapsam dışıdır.</p>
+            <p class="sinir-durust-not" data-i18n="s2_not">Ölçmediğimiz şeyi ölçmüş gibi yazmıyoruz. Her sınır açık sürümün dürüst kapsamıdır.</p>
+          </div>
+          <div class="sinir-muhur" aria-hidden="true">
+            <svg class="sinir-muhur-cerceve" viewBox="0 0 480 480" focusable="false">
+              <path d="M480.0 240.0L465.4 256.1L477.6 274.2L460.8 288.0L470.3 307.6L451.8 319.0L458.3 339.7L438.4 348.3L441.9 369.8L420.9 375.4L421.4 397.2L399.8 399.8L397.2 421.4L375.4 420.9L369.8 441.9L348.3 438.4L339.7 458.3L319.0 451.8L307.6 470.3L288.0 460.8L274.2 477.6L256.1 465.4L240.0 480.0L223.9 465.4L205.8 477.6L192.0 460.8L172.4 470.3L161.0 451.8L140.3 458.3L131.7 438.4L110.2 441.9L104.6 420.9L82.8 421.4L80.2 399.8L58.6 397.2L59.1 375.4L38.1 369.8L41.6 348.3L21.7 339.7L28.2 319.0L9.7 307.6L19.2 288.0L2.4 274.2L14.6 256.1L0.0 240.0L14.6 223.9L2.4 205.8L19.2 192.0L9.7 172.4L28.2 161.0L21.7 140.3L41.6 131.7L38.1 110.2L59.1 104.6L58.6 82.8L80.2 80.2L82.8 58.6L104.6 59.1L110.2 38.1L131.7 41.6L140.3 21.7L161.0 28.2L172.4 9.7L192.0 19.2L205.8 2.4L223.9 14.6L240.0 0.0L256.1 14.6L274.2 2.4L288.0 19.2L307.6 9.7L319.0 28.2L339.7 21.7L348.3 41.6L369.8 38.1L375.4 59.1L397.2 58.6L399.8 80.2L421.4 82.8L420.9 104.6L441.9 110.2L438.4 131.7L458.3 140.3L451.8 161.0L470.3 172.4L460.8 192.0L477.6 205.8L465.4 223.9Z" fill="#CC2A33"/>
+              <circle cx="240" cy="240" r="204" fill="none" stroke="#F5F1E8" stroke-width="3"/>
+            </svg>
+            <span class="sinir-muhur-ic">
+              <svg class="sinir-muhur-ikon" viewBox="0 0 48 48" focusable="false"><use id="sinir-muhur-use" href="#m-akrep"/></svg>
+              <span id="sinir-muhur-yazi" class="sinir-muhur-yazi" data-i18n="s2_muhur_etiket">kapsam dışı</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · Büyüyen Yol Haritası (Kutusuz, Basamaklı Yatay Anıt Satırlar!) -->
+    <section id="slayt-3" class="slayt slayt-yol" aria-labelledby="s3-baslik">
+      <div class="slayt-ic slayt-yol-ic">
+        <p class="slayt-kicker">
+          <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-bayindir"/></svg>
+          <span data-i18n="s3_etiket">büyüme sırası</span>
+        </p>
+        <h2 id="s3-baslik" class="slayt-h2" data-i18n="s3_baslik">Büyüyen yol haritası</h2>
+        <p class="tepeler-not" data-i18n="s3_not">töre’den sonraki halkalar kapalı geliştiriliyor; henüz indirmeye açık değiller.</p>
+        <div class="gecmis-yol">
+          <p class="gecmis-yol-etiket" data-i18n="s3_gecmis_etiket">35 günlük geçmişimiz · 27 Kas – 31 Ara 2026</p>
+          <ol class="gecmis-yol-liste">
+            <li class="gecmis-adim">
+              <div class="gecmis-adim-ust">
+                <svg class="gecmis-adim-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-serge"/></svg>
+                <time class="gecmis-adim-tarih" datetime="2026-11-27" data-i18n="s3_g1_t">27 Kas 2026</time>
+              </div>
+              <span class="gecmis-adim-ad" data-i18n="s3_g1_a">İlk çerezsiz vitrin ve kültür dili</span>
+            </li>
+            <li class="gecmis-adim">
+              <div class="gecmis-adim-ust">
+                <svg class="gecmis-adim-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-agac"/></svg>
+                <time class="gecmis-adim-tarih" datetime="2026-12-06" data-i18n="s3_g2_t">6 Ara 2026</time>
+              </div>
+              <span class="gecmis-adim-ad" data-i18n="s3_g2_a">İlk Zenodo ön baskısı</span>
+            </li>
+            <li class="gecmis-adim">
+              <div class="gecmis-adim-ust">
+                <svg class="gecmis-adim-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yuregir"/></svg>
+                <time class="gecmis-adim-tarih" datetime="2026-12-13" data-i18n="s3_g3_t">13 Ara 2026</time>
+              </div>
+              <span class="gecmis-adim-ad" data-i18n="s3_g3_a">Kurultay kapısı ve 2. Zenodo notu</span>
+            </li>
+            <li class="gecmis-adim">
+              <div class="gecmis-adim-ust">
+                <svg class="gecmis-adim-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-cengel"/></svg>
+                <time class="gecmis-adim-tarih" datetime="2026-12-30" data-i18n="s3_g4_t">30 Ara 2026</time>
+              </div>
+              <span class="gecmis-adim-ad" data-i18n="s3_g4_a">.töre v0.2, 14 Lean kanıtı ve Mühür-240</span>
+            </li>
+          </ol>
+        </div>
+        <div class="sutun-sahne">
+          <ol class="sutun-dizisi" lang="tr">
+            <li class="sutun-hat sutun-1">
+              <span class="sutun-tepe"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yuregir"/></svg></span>
+              <span class="sutun-ad">töre</span>
+              <span class="sutun-ozet" data-i18n="s3_o1">Açık Türkçe güvenlik dili ve kanıt paketi</span>
+              <span class="sutun-durum durum-acik" data-i18n="s3_d1">1 Oca 2027 · 35. gün · Açık</span>
+            </li>
+            <li class="sutun-hat sutun-2">
+              <span class="sutun-tepe"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-otag"/></svg></span>
+              <span class="sutun-ad">Otağ</span>
+              <span class="sutun-ozet" data-i18n="s3_o2">Yerel kurallı masaüstü çalışma alanı</span>
+              <span class="sutun-durum" data-i18n="s3_d2">02 · Kapalı</span>
+            </li>
+            <li class="sutun-hat sutun-3">
+              <span class="sutun-tepe"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-salur"/></svg></span>
+              <span class="sutun-ad">Arslan</span>
+              <span class="sutun-ozet" data-i18n="s3_o3">Sade çevrimdışı sohbet uygulaması</span>
+              <span class="sutun-durum" data-i18n="s3_d3">03 · Kapalı</span>
+            </li>
+            <li class="sutun-hat sutun-4">
+              <span class="sutun-tepe"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-bayindir"/></svg></span>
+              <span class="sutun-ad">Mete</span>
+              <span class="sutun-ozet" data-i18n="s3_o4">Onaylı ajanlık ve araç yürütme</span>
+              <span class="sutun-durum" data-i18n="s3_d4">04 · Kapalı</span>
+            </li>
+            <li class="sutun-hat sutun-5">
+              <span class="sutun-tepe"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-tunduk"/></svg></span>
+              <span class="sutun-ad">Ülke</span>
+              <span class="sutun-ozet" data-i18n="s3_o5">Yalıtılmış güvenli işletim sistemi</span>
+              <span class="sutun-durum" data-i18n="s3_d5">05 · Kapalı</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · Açık Hesap (Kutusuz Açık Defter · İkili Açılır Düzen!) -->
+    <section id="slayt-4" class="slayt slayt-ikili slayt-ikili-ters" data-hover-split="none" aria-labelledby="s4-baslik">
+      <div class="bolme" data-split-side="left">
+        <p class="slayt-kicker">
+          <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-sandikli"/></svg>
+          <span data-i18n="s4_etiket">açık gider</span>
+        </p>
+        <h2 id="s4-baslik" class="slayt-h2" data-i18n="s4_baslik">Açık hesap</h2>
+        <p class="hesap-sayi">$0</p>
+        <p class="hesap-etiket" data-i18n="s4_gelir">Bugünkü dış gelir</p>
+        <div class="hesap-hedef">
+          <p class="hesap-hedef-sayi" data-i18n="s4_hedef_sayi">$39.000</p>
+          <p class="hesap-etiket" data-i18n="s4_hedef">Yıllık bağımsızlık hedefi</p>
+        </div>
+      </div>
+      <div class="bolme bolme-ayrac" data-split-side="right">
+        <div class="hesap-defter">
+          <table class="hesap-tablo">
+            <caption data-i18n="s4_tablo">Aylık giderler</caption>
+            <thead>
+              <tr><th scope="col" data-i18n="s4_kalem">Kalem</th><th scope="col" data-i18n="s4_tutar">Aylık tutar</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Claude Max</th><td>$100</td></tr>
+              <tr><th scope="row">Antigravity</th><td>$100</td></tr>
+              <tr><th scope="row">Grok</th><td>$20</td></tr>
+              <tr><th scope="row">ChatGPT Plus</th><td>$20</td></tr>
+              <tr><th scope="row">Hetzner CX23</th><td data-i18n="s4_hetzner">€5,99 (~$6,50)</td></tr>
+              <tr><th scope="row">tore-dili.org</th><td data-i18n="s4_alan">$11,20/yıl (~$0,93)</td></tr>
+              <tr><th scope="row">GitHub Pages</th><td>$0</td></tr>
+              <tr><th scope="row" data-i18n="s4_yasam">Tam zamanlı geliştirme ve yaşam gideri</th><td data-i18n="s4_yasam_tutar">$3.000</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><th scope="row" data-i18n="s4_toplam">Toplam</th><td data-i18n="s4_toplam_tutar">~$3.247/ay</td></tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · Destek | Yatırımcı, kurumsal iletişim ve PGP (3 bağımsız 3B odak!) -->
+    <section id="slayt-5" class="slayt slayt-destek" data-hover-focus="none" aria-labelledby="s5-baslik">
+      <svg class="destek-agac" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-agac"/></svg>
+      <div class="bolme">
+        <div class="destek-baslik-blok">
+          <p class="slayt-kicker">
+            <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-bugduz"/></svg>
+            <span data-i18n="s5_etiket">birlikte büyüt</span>
+          </p>
+          <h2 id="s5-baslik" class="slayt-h2" data-i18n="s5_baslik">Destek olmak istersen</h2>
+        </div>
+        <ol class="destek-liste">
+          <li class="destek-satir" data-focus-item="1">
+            <div class="destek-bas">
+              <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-bugduz"/></svg>
+              <span class="destek-no">01</span>
+              <h3 class="destek-ad" data-i18n="s5_d1_ad">Maddi destek + paylaş</h3>
+            </div>
+            <p class="destek-metin" data-i18n="s5_d1_metin">Geliştirme zamanına destek olur; hisse ya da kazanç sözü vermez.</p>
+            <div class="eylem-satir">
+              <a class="eylem-hat eylem-vurgu" href="https://github.com/torelang" target="_blank" rel="noopener noreferrer">
+                <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-bugduz"/></svg>
+                <span class="eylem-metin">GitHub Sponsors</span>
+                <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+                <span class="eylem-cizgi" aria-hidden="true"></span>
+              </a>
+              <button class="eylem-hat" type="button" data-copy-share>
+                <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yazir"/></svg>
+                <span class="eylem-metin" data-i18n="s5_d1_kopyala">Metni kopyala</span>
+                <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+                <span class="eylem-cizgi" aria-hidden="true"></span>
+              </button>
+            </div>
+          </li>
+          <li class="destek-satir" data-focus-item="2">
+            <div class="destek-bas">
+              <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yazir"/></svg>
+              <span class="destek-no">02</span>
+              <h3 class="destek-ad" data-i18n="s5_d2_ad">Ücretsiz destek: Duyur</h3>
+            </div>
+            <p class="destek-metin" data-i18n="s5_d2_metin">Hazır kısa notu kopyala, kendi çevrende paylaş.</p>
+            <div class="eylem-satir">
+              <button class="eylem-hat" type="button" data-copy-share>
+                <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-yazir"/></svg>
+                <span class="eylem-metin" data-i18n="s5_d2_kopyala">Notu kopyala</span>
+                <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+                <span class="eylem-cizgi" aria-hidden="true"></span>
+              </button>
+            </div>
+          </li>
+        </ol>
+        <ul class="destek-elmaslar">
+          <li><span class="elmas-nokta elmas-1" aria-hidden="true"></span><span data-i18n="s5_elmas_1">çerezsiz</span></li>
+          <li><span class="elmas-nokta elmas-2" aria-hidden="true"></span><span data-i18n="s5_elmas_2">açık çekirdek</span></li>
+          <li><span class="elmas-nokta elmas-3" aria-hidden="true"></span><span data-i18n="s5_elmas_3">14 Lean kanıtı</span></li>
+          <li><span class="elmas-nokta elmas-4" aria-hidden="true"></span><span data-i18n="s5_elmas_4">bağımsız</span></li>
+        </ul>
+      </div>
+      <div class="bolme bolme-ayrac destek-sag" data-focus-item="3">
+        <p class="kart-ust-etiket">
+          <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okyay"/></svg>
+          <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-dodurga"/></svg>
+          <span data-i18n="s5_muhur_etiket">doğrudan kanal</span>
+        </p>
+        <h2 class="slayt-h2" data-i18n="s5_iletisim_baslik">Yatırımcı, kurumsal iletişim ve PGP</h2>
+        <p class="slayt-metin" data-i18n="s5_pgp_metin">Kurumsal deneme, araştırma ortaklığı veya yatırım görüşmesi için doğrudan yaz. Gizli bir şey göndereceksen önce açık anahtarımızla şifrele ve parmak izini doğrula.</p>
+        <p class="iletisim-eposta"><a class="bag" href="mailto:iletisim@tore-dili.org">iletisim@tore-dili.org</a></p>
+        <div class="eylem-satir pgp-indir">
+          <a class="eylem-hat" href="mailto:iletisim@tore-dili.org">
+            <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okyay"/></svg>
+            <span class="eylem-metin" data-i18n="s5_d3_yaz">E-posta yaz</span>
+            <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+            <span class="eylem-cizgi" aria-hidden="true"></span>
+          </a>
+          <a class="eylem-hat eylem-vurgu" href="pgp.asc" download="tore-dili-pgp.asc">
+            <svg class="eylem-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-kayi"/></svg>
+            <span class="eylem-metin" data-i18n="s5_pgp_indir">PGP anahtarını indir</span>
+            <svg class="yon-ok" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+            <span class="eylem-cizgi" aria-hidden="true"></span>
+          </a>
+        </div>
+        <code class="pgp-parmak">C141 9797 4C14 7D89 1A62 9887 3C04 9B30 9E94 B843</code>
+        <p class="slayt-not" data-i18n="s5_pgp_sure">Ed25519 · 29 Aralık 2028</p>
+      </div>
+    </section>
+
+    <!-- 6 · Beslendiklerimiz ve Atıflar -->
+    <section id="slayt-6" class="slayt slayt-atif" aria-labelledby="s6-baslik">
+      <svg class="slayt-motif" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-suyolu"/></svg>
+      <div class="slayt-ic">
+        <h2 id="s6-baslik" class="slayt-h2" data-i18n="s6_baslik">Beslendiklerimiz ve atıflar</h2>
+        <p class="slayt-giris" data-i18n="s6_bagimsiz">töre bağımsız bir çalışmadır. Burada adı geçen hiçbir kişi ya da kurumla resmî ortaklık yoktur; hiçbiri töre’yi onaylamış ya da desteklemiş sayılmaz.</p>
+
+        <div class="atif-izgara">
+          <section class="atif-grup" aria-labelledby="s6-g1">
+            <svg class="atif-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-elibelinde"/></svg>
+            <h3 id="s6-g1" class="atif-baslik">
+              <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-elibelinde"/></svg>
+              <span data-i18n="s6_g1">Kültür ve dil mirası</span>
+            </h3>
+            <ul class="atif-liste">
+              <li data-i18n="s6_k1">Yunus Emre ve Anadolu halk ozanları</li>
+              <li data-i18n="s6_k2">Mustafa Kemal Atatürk, Geometri (1937)</li>
+              <li data-i18n="s6_k3">Türk Dil Kurumu (TDK)</li>
+              <li data-i18n="s6_k4">Orhun Yazıtları ve Kutadgu Bilig</li>
+              <li>TÜBİTAK BİLGEM (BILGEM-AI)</li>
+            </ul>
+          </section>
+
+          <section class="atif-grup" aria-labelledby="s6-g2">
+            <svg class="atif-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg>
+            <h3 id="s6-g2" class="atif-baslik">
+              <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-goz"/></svg>
+              <span data-i18n="s6_g2">Türkçe ölçümler</span>
+            </h3>
+            <ul class="atif-liste">
+              <li>Toraman et al. (2026), <cite>TurkBench</cite> · <a class="bag" href="https://arxiv.org/abs/2601.07020" target="_blank" rel="noopener noreferrer">arXiv:2601.07020</a></li>
+              <li>Bayram et al. (2025), <cite>TR-MMLU</cite> · <a class="bag" href="https://arxiv.org/abs/2501.00593" target="_blank" rel="noopener noreferrer">arXiv:2501.00593</a></li>
+              <li>Bayram et al. (2025), <cite>Tokens with Meaning</cite> · <a class="bag" href="https://arxiv.org/abs/2508.14292" target="_blank" rel="noopener noreferrer">arXiv:2508.14292</a></li>
+              <li>Bayram (2026), <cite>Turkish MMLU Pro</cite> · <a class="bag" href="https://arxiv.org/abs/2609.15467" target="_blank" rel="noopener noreferrer">arXiv:2609.15467</a></li>
+              <li>Katar et al. (2026), <cite>Bilge</cite> · <a class="bag" href="https://arxiv.org/abs/2612.28365" target="_blank" rel="noopener noreferrer">arXiv:2612.28365</a></li>
+            </ul>
+          </section>
+
+          <section class="atif-grup" aria-labelledby="s6-g3">
+            <svg class="atif-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-kinik"/></svg>
+            <h3 id="s6-g3" class="atif-baslik">
+              <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-kinik"/></svg>
+              <span data-i18n="s6_g3">Dilbilim, bilgi ve güvenlik</span>
+            </h3>
+            <ul class="atif-liste">
+              <li>Oflazer (1994; 2018) · Slobin &amp; Aksu-Koç (1982) · Aikhenvald (2004)</li>
+              <li>Quine (1940) · Shannon (1948) · Austin (1962) · Searle (1969)</li>
+              <li>Denning (1976) · Sabelfeld &amp; Myers (2003)</li>
+              <li>Greshake et al. (2023) · <a class="bag" href="https://arxiv.org/abs/2302.12173" target="_blank" rel="noopener noreferrer">arXiv:2302.12173</a></li>
+              <li>Debenedetti et al. (2025), <cite>CaMeL</cite> · <a class="bag" href="https://arxiv.org/abs/2503.18813" target="_blank" rel="noopener noreferrer">arXiv:2503.18813</a></li>
+            </ul>
+          </section>
+
+          <section class="atif-grup" aria-labelledby="s6-g4">
+            <svg class="atif-arka-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-cengel"/></svg>
+            <h3 id="s6-g4" class="atif-baslik">
+              <svg class="satir-tamga" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-cengel"/></svg>
+              <span data-i18n="s6_g4">Açık araçlar ve altyapı</span>
+            </h3>
+            <ul class="atif-liste">
+              <li>Lean 4 · ISO C99 (GCC/Clang, ASan+UBSan)</li>
+              <li>Literata (OFL) · GnuPG (Ed25519)</li>
+              <li>GitHub Pages · Cloudflare · Hetzner</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <footer class="altbilgi">
+        <p lang="tr">töre · 2027</p>
+      </footer>
+    </section>
+
+    <!-- Sağ kenar slayt rayı: en üstte kapağa, en altta #slayt-0'a yumuşakça döner -->
+    <nav id="hub-rail" aria-label="Slaytlar">
+      <button id="btn-onceki-slayt" class="rail-ok" type="button" aria-label="Önceki slayt">
+        <svg class="ok-ikon ok-yukari" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+      </button>
+      <button class="rail-nokta" type="button" data-jump-slide="0" aria-current="true"><span class="sr-only" data-i18n="rail_0">töre projesi</span></button>
+      <button class="rail-nokta" type="button" data-jump-slide="1"><span class="sr-only" data-i18n="rail_1">Okuma sırası</span></button>
+      <button class="rail-nokta" type="button" data-jump-slide="2"><span class="sr-only" data-i18n="rail_2">Neyi kanıtlamadık?</span></button>
+      <button class="rail-nokta" type="button" data-jump-slide="3"><span class="sr-only" data-i18n="rail_3">Büyüyen yol haritası</span></button>
+      <button class="rail-nokta" type="button" data-jump-slide="4"><span class="sr-only" data-i18n="rail_4">Açık hesap</span></button>
+      <button class="rail-nokta" type="button" data-jump-slide="5"><span class="sr-only" data-i18n="rail_5">Destek ve iletişim</span></button>
+      <button class="rail-nokta" type="button" data-jump-slide="6"><span class="sr-only" data-i18n="rail_6">Beslendiklerimiz ve atıflar</span></button>
+      <button id="btn-sonraki-slayt" class="rail-ok" type="button" aria-label="Sonraki slayt">
+        <svg class="ok-ikon ok-asagi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#m-okharfi"/></svg>
+      </button>
+    </nav>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
