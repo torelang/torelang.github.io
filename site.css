@@ -1120,14 +1120,14 @@ body[data-scene="levels"] #level-teknik .level-content   { animation-delay: 280m
 }
 
 .level-kod-satir {
-  color: var(--yesil);
+  color: var(--ikincil);
   font-family: var(--mono);
   font-size: 13px;
   font-weight: 600;
 }
 
 .level-label-kod {
-  color: var(--mavi-vurgu);
+  color: var(--murekkep);
   font-family: var(--mono);
   font-size: clamp(20px, 1.9vw, 30px) !important;
   font-weight: 600;
@@ -1851,12 +1851,6 @@ html[lang="en"] .tore-tetik:focus-visible {
   font-weight: 600;
 }
 
-#slayt-0 .slayt-not {
-  margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1px solid var(--cizgi);
-}
-
 /* ==================== 13 · Slayt 1 · Mavi · Sarı · Yeşil (Çizgisiz, 03=02 Yapısı) ==================== */
 
 #slayt-1 .bolme {
@@ -1884,7 +1878,7 @@ html[lang="en"] .tore-tetik:focus-visible {
 }
 
 .okuma-mavi .slayt-h1-makale b {
-  color: var(--mavi-vurgu);
+  color: var(--murekkep);
 }
 
 .okuma-vitrin .durak-no {
