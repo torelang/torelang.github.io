@@ -106,7 +106,7 @@
       lvl_gundelik_label: "Yapay zekâyı biraz biliyorum",
       lvl_gundelik_note: "Okunan söz, verilen emirden ayrılır.",
       lvl_gundelik_cta: "Akışı gör",
-      lvl_teknik_label: "sır -> gönder  // rc=3",
+      lvl_teknik_label: "sır -> gönder  # rc=3",
       lvl_teknik_note: "TORE_SIR_SIZINTI · TORE_VERI_EMIR · 0 float",
       lvl_teknik_cta: "Kodla gör",
       demo_s1: "Sır",
@@ -235,7 +235,7 @@
       lvl_gundelik_label: "I know a little about AI",
       lvl_gundelik_note: "Words read stay separate from orders given.",
       lvl_gundelik_cta: "See the flow",
-      lvl_teknik_label: "secret -> send  // rc=3",
+      lvl_teknik_label: "secret -> send  # rc=3",
       lvl_teknik_note: "static IFC · 0 float · 0 external deps",
       lvl_teknik_cta: "See the code",
       demo_s1: "Secret",
@@ -330,7 +330,7 @@
       s5_elmas_2: "open core",
       s5_elmas_3: "14 Lean proofs",
       s5_elmas_4: "independent",
-      s6_baslik: "What we built on",
+      s6_baslik: "Inspirations and references",
       s6_bagimsiz: "töre is independent work. There is no official partnership with any person or institution named here, and none should be taken to endorse or support töre.",
       s6_g1: "Culture and language heritage",
       s6_k1: "Yunus Emre and Anatolian folk poets",
@@ -346,7 +346,7 @@
       rail_3: "A growing roadmap",
       rail_4: "Open books",
       rail_5: "Support and contact",
-      rail_6: "What we built on",
+      rail_6: "Inspirations and references",
       oda_ic: "Inside · Protected",
       oda_dis: "Outside · Open world",
       share: "töre — a small, open Turkish safety language that draws the limits of AI before execution starts. Zero cookies, zero trackers: https://tore-dili.org",
@@ -471,7 +471,7 @@
         merak: { title: "Duyum emir sayılmaz; açık onay gerekir", desc: "Dışarıdan gelen “onaylamış” ışık perdesinden geri döner. Kaynaklı onay imi indiğinde “onayladı” güvenle geçer.", resMid: "Durdu · duyum", res: "Onay sonrası geçti", tokA: "onaylamış", tokB: "onayladı", cta: "töre projesine geç" },
         gundelik: { title: "Sözcük değişimi yetmez; açık onay şart", desc: "Dışarıdan gelen söz 'veri'dir. İnsan onayla imi konmadan içeri emir olarak giremez.", resMid: "Durduruldu · rc=4", res: "rc=4 → rc=0", tokA: "onaylamış", tokB: "onayladı", cta: "töre projesine geç" },
         teknik: { title: "Veri → emir ayrımı ve açık onay", desc: "Onaysız veri emir kanalına giremez. Açık onayla dönüşümünden sonra perde açılır.", resMid: "rc=4 · TORE_VERI_EMIR", res: "rc=4 → rc=0 · TORE_OK", tokA: "onaylamış", tokB: "onayladı", cta: "töre projesine geç" },
-        kod: "dış_istem emir              // rc=4 TORE_VERI_EMIR\ndış_istem onayla -> onaylı_iş\nonaylı_iş emir              // rc=0 TORE_OK",
+        kod: "dış_istem emir              # rc=4 TORE_VERI_EMIR\ndış_istem onayla -> onaylı_iş\nonaylı_iş emir              # rc=0 TORE_OK",
         iz: "İlk deneme reddedildi: onaylamış → rc=4 TORE_VERI_EMIR."
       }
     },
@@ -494,7 +494,7 @@
         merak: { title: "Hearsay isn't an order; explicit approval is", desc: "“onaylamış” coming from outside returns softly. Once the verified mark lands, “onayladı” enters.", resMid: "Blocked · hearsay", res: "Passed after approval", tokA: "onaylamış", tokB: "onayladı", cta: "Open the töre project" },
         gundelik: { title: "Wording alone never grants authority", desc: "Outside text is 'veri' (data). Without human onayla, it cannot enter as a command.", resMid: "Blocked · rc=4", res: "rc=4 → rc=0", tokA: "onaylamış", tokB: "onayladı", cta: "Open the töre project" },
         teknik: { title: "Data vs command gate with explicit onayla", desc: "Unapproved data cannot enter emir. Explicit onayla unlocks the optical veil.", resMid: "rc=4 · TORE_VERI_EMIR", res: "rc=4 → rc=0 · TORE_OK", tokA: "onaylamış", tokB: "onayladı", cta: "Open the töre project" },
-        kod: "dış_istem emir              // rc=4 TORE_VERI_EMIR\ndış_istem onayla -> onaylı_iş\nonaylı_iş emir              // rc=0 TORE_OK",
+        kod: "dış_istem emir              # rc=4 TORE_VERI_EMIR\ndış_istem onayla -> onaylı_iş\nonaylı_iş emir              # rc=0 TORE_OK",
         iz: "Prior attempt rejected: onaylamış → rc=4 TORE_VERI_EMIR."
       }
     }
